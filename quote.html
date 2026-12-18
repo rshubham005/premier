@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Get a Quote | Premier Cleaning Brisbane</title>
+<meta name="description" content="Tell us about your home or workplace and the day that suits. Premier Cleaning Brisbane will come back to you with a quote.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 20 14"><path d="M1 7h18M13 1l6 6-6 6"/></symbol></svg>
+<div class="dark" id="top">
+<header>
+ <a class="logo" href="index.html"><img src="images/logo.svg" width="196" height="85" alt="Premier Cleaning Brisbane, home"></a>
+ <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 2h22M2 10h22M2 18h22"/></svg></button>
+ <nav id="nav" aria-label="Main">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <div class="sub"><a href="services.html">Services</a><button id="subbtn" aria-label="Show services" aria-expanded="false" aria-controls="submenu"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg></button>
+   <div id="submenu" hidden><a href="services.html#residential">Residential Cleaning</a><a href="services.html#commercial">Commercial Cleaning</a></div></div>
+  <a class="m-only" href="quote.html" aria-current="page">Get a Quote</a>
+ </nav>
+ <a class="btn" href="quote.html" aria-current="page">Get a Quote</a>
+</header>
+<main>
+<div class="light">
+<section class="quote" id="quote">
+ <div class="intro">
+  <p class="eye b">Get a Quote</p>
+  <h1>Tell us about your space.</h1>
+  <p>Choose the clean you need and a day that suits. We’ll come back to you with a quote.</p>
+  <div class="pic"><img src="images/stock-wiping-bench.jpg" alt="Cleaner wiping down a bench with a cloth and spray"><img src="images/stock-office.jpg" alt="" loading="lazy"></div>
+ </div>
+<div class="panel">
+  <form id="form" novalidate>
+   <ol class="steps" aria-label="Progress"><li>Your clean</li><li>The space</li><li>Your booking</li></ol>
+   <div data-step="0">
+    <fieldset data-req="type" data-msg="Choose residential or commercial."><legend>What do you need cleaned?</legend><div class="opts big" data-radio="type"></div><p class="err" role="alert"></p></fieldset>
+    <fieldset data-req="service" data-msg="Choose the type of clean." id="svc" hidden><legend>Type of clean</legend><div class="opts" data-radio="service"></div><p class="err" role="alert"></p></fieldset>
+    <div class="f" data-req="suburb" data-msg="Enter your suburb or postcode."><label class="q" for="suburb">Suburb or postcode</label><input id="suburb" name="suburb" autocomplete="postal-code" aria-describedby="e-suburb"><p class="err" id="e-suburb" role="alert"></p></div>
+   </div>
+   <div data-step="1" hidden>
+    <div data-for="Residential">
+     <div class="two">
+      <fieldset data-req="bedrooms" data-msg="Choose how many bedrooms."><legend>Bedrooms</legend><div class="opts" data-radio="bedrooms"></div><p class="err" role="alert"></p></fieldset>
+      <fieldset data-req="bathrooms" data-msg="Choose how many bathrooms."><legend>Bathrooms</legend><div class="opts" data-radio="bathrooms"></div><p class="err" role="alert"></p></fieldset>
+     </div>
+     <fieldset data-req="often" data-msg="Choose how often." id="often"><legend>How often?</legend><div class="opts" data-radio="often"></div><p class="err" role="alert"></p></fieldset>
+    </div>
+    <div data-for="Commercial">
+     <fieldset data-req="size" data-msg="Choose a size, or Not sure."><legend>Approximate size</legend><div class="opts" data-radio="size"></div><p class="err" role="alert"></p></fieldset>
+     <fieldset data-req="coften" data-msg="Choose how often."><legend>How often?</legend><div class="opts" data-radio="coften"></div><p class="err" role="alert"></p></fieldset>
+    </div>
+    <div class="f"><label class="q" for="notes">Anything we should know? <small>(optional)</small></label><textarea id="notes" name="notes" aria-describedby="h-notes"></textarea><p class="hint" id="h-notes">Pets, parking, access or areas that need extra attention.</p></div>
+   </div>
+   <div data-step="2" hidden>
+    <div class="two">
+     <div class="f" data-date><label class="q" for="date">Preferred date <small>(optional)</small></label><input id="date" name="date" type="date" aria-describedby="e-date"><p class="err" id="e-date" role="alert"></p></div>
+     <fieldset><legend>Preferred time <small>(optional)</small></legend><div class="opts" data-radio="time"></div></fieldset>
+    </div>
+    <div class="f" data-req="name" data-msg="Enter your name."><label class="q" for="name">Full name</label><input id="name" name="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name" role="alert"></p></div>
+    <div class="two">
+     <div class="f" data-req="phone" data-msg="Enter a valid Australian phone number."><label class="q" for="phone">Mobile</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="h-phone e-phone"><p class="hint" id="h-phone">To confirm access and timing.</p><p class="err" id="e-phone" role="alert"></p></div>
+     <div class="f" data-req="email" data-msg="Enter a valid email address."><label class="q" for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><p class="err" id="e-email" role="alert"></p></div>
+    </div>
+    <p class="hint" style="margin:0 0 20px">We only use these details to prepare your quote and arrange your clean.</p>
+   </div>
+   <div class="go"><button type="button" class="txt" id="back" hidden>Back</button><button class="btn" id="next">Continue</button></div>
+  </form>
+  <div id="done" tabindex="-1" hidden>
+   <svg viewBox="0 0 48 48" aria-hidden="true"><circle pathLength="1" cx="24" cy="24" r="22"/><path pathLength="1" d="M14 25l7 7 14-15"/></svg>
+   <h3 id="thanks"></h3><p>Here’s what you’ve asked us to quote.</p>
+   <dl id="sum"></dl>
+   <p class="note">Website preview: this request hasn’t been sent to anyone yet.</p>
+   <button type="button" class="txt" id="edit">Change something</button>
+  </div>
+ </div>
+</section>
+
+<section class="how" id="how"><h2 data-in>What happens next</h2><ol>
+  <li data-in><svg class="draw" viewBox="0 0 40 40" aria-hidden="true"><path pathLength="1" d="M9 4h22v32H9z"/><path pathLength="1" d="M15 13h10M15 20h10M15 27h6"/></svg><h3>We check the details</h3><p>We read through the type of clean, the size and anything you’ve asked us to look out for.</p></li>
+  <li data-in style="--d:0.14s"><svg class="draw" viewBox="0 0 40 40" aria-hidden="true"><path pathLength="1" d="M4 9h32v23H4z"/><path pathLength="1" d="M4 10l16 13 16-13"/></svg><h3>You get your quote</h3><p>We come back to you with a quote and confirm a time.</p></li>
+  <li data-in style="--d:0.28s"><svg class="draw" viewBox="0 0 40 40" aria-hidden="true"><path pathLength="1" d="M18 4c2 9 5 12 14 14-9 2-12 5-14 14-2-9-5-12-14-14 9-2 12-5 14-14z"/><path pathLength="1" d="M32 27c.8 3.500 1.800 4.500 5 5.500-3.200 1-4.200 2-5 5.500"/></svg><h3>Enjoy the clean</h3><p>If something isn’t right, our 48 hour guarantee has you covered.</p></li>
+ </ol></section>
+</div>
+</main>
+
+<footer>
+ <div class="foot">
+  <div data-in><h2>Ready for a higher standard?</h2><a class="btn" href="services.html">Our Services <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+  <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="about.html#checklist">100 point checklist</a></li><li><a href="services.html">Services</a></li><li><a href="index.html#how">How it works</a></li></ul></div>
+  <div><h3>Book a clean</h3><ul><li><a href="quote.html?type=Residential&amp;service=Regular%20clean">Regular home cleaning</a></li><li><a href="quote.html?type=Residential&amp;service=Deep%20clean">Deep cleaning</a></li><li><a href="quote.html?type=Residential&amp;service=End%20of%20lease%20(bond)%20clean">End of lease (bond) cleaning</a></li><li><a href="quote.html?type=Commercial&amp;service=Office">Office cleaning</a></li></ul></div>
+ </div>
+ <p class="vow"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M20 2l18 6.500v15C38 33 31 40 20 44 9 40 2 33 2 23.500v-15z"/><path d="M12.500 23l5.500 5.500L28.500 17"/></svg><span>Not completely satisfied? We’ll come back within 48 hours, at no extra charge.</span></p>
+ <div class="base"><span>© 2026 Premier Cleaning Brisbane, Queensland</span><a href="#top">Back to top <svg class="arr" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+ <img class="mark" src="images/wordmark.svg" width="1096" height="102" alt="" loading="lazy">
+</footer>
+</div>
+<script src="js/site.js"></script>
+<script src="js/quote.js"></script>
+</body>
+</html>

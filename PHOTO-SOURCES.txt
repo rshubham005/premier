@@ -1,0 +1,16 @@
+New stock photos added in this version (file in images/ : source)
+
+checklist-bedrooms.jpg      Unsplash, Spacejoy           https://unsplash.com/photos/XM-miHibz64
+checklist-bathrooms.jpg     Pexels, Karolina Grabowska   https://www.pexels.com/photo/4239091/
+checklist-kitchen.jpg       Unsplash, R ARCHITECTURE     https://unsplash.com/photos/TRCJ-87Yoh0
+checklist-dining-room.jpg   Pexels, Vecislavas Popa      https://www.pexels.com/photo/1571463/
+checklist-living-areas.jpg  Unsplash, Spacejoy           https://unsplash.com/photos/RqO6kwm4tZY
+checklist-home-office.jpg   Unsplash, Slava Keyzman      https://unsplash.com/photos/ZG4Y6lLPARw
+checklist-laundry.jpg       Pexels, Sarah Chai           https://www.pexels.com/photo/7282372/
+checklist-whole-home.jpg    Unsplash, Sidekix Media      https://unsplash.com/photos/wRzBarqn3hs
+cta-living-room.jpg         Unsplash, Spacejoy           https://unsplash.com/photos/9M66C_w_ToM
+services-hero.jpg           Unsplash, R ARCHITECTURE     https://unsplash.com/photos/wDDfbanbhl8
+services-residential.jpg    Unsplash, Sidekix Media      https://unsplash.com/photos/t294_ZZP2pg
+services-commercial.jpg     Unsplash, Verne Ho           Unsplash photo no. 26443
+
+Licences: https://unsplash.com/license and https://www.pexels.com/license/
